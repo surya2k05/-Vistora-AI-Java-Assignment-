@@ -1,0 +1,6 @@
+@echo off
+echo Building Application...
+"C:\Users\lenovo\Downloads\maven-mvnd-1.0.3-windows-amd64\maven-mvnd-1.0.3-windows-amd64\bin\mvnd.exe" clean install -DskipTests
+
+echo Starting Application...
+"C:\Users\lenovo\Downloads\maven-mvnd-1.0.3-windows-amd64\maven-mvnd-1.0.3-windows-amd64\bin\mvnd.exe" spring-boot:run

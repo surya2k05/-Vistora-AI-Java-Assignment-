@@ -1,0 +1,11 @@
+target/
+generated-sources/
+.mvn/
+.vscode/
+.idea/
+*.class
+*.log
+*.ctxt
+.DS_Store
+help.md
+crawler-config.json
